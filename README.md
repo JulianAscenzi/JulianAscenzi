@@ -20,7 +20,7 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 - **Frontend:** React, TypeScript
 - **Data & Persistence:** PostgreSQL, Flyway, JPA / Hibernate, transactions, concurrency control
 - **Security:** JWT, Spring Security, BCrypt
-- **Testing:** JUnit 5, Mockito, pytest, Playwright
+- **Testing & Automation:** JUnit 5, Mockito, pytest, Playwright, Robot Framework
 - **Delivery & Infrastructure:** Docker, Docker Compose, Kubernetes (kind), Helm, GitHub Actions, GHCR, Terraform
 - **Observability:** Prometheus, Grafana, Micrometer, Alertmanager, SLI / SLOs
 - **ML / Data:** scikit-learn, pandas, Jupyter
@@ -41,7 +41,18 @@ Full-stack inventory and sales application for small businesses, with product an
 
 `Java 21` · `Spring Boot 4` · `React` · `TypeScript` · `PostgreSQL` · `Flyway` · `Docker` · `Kubernetes` · `Helm` · `Terraform`
 
-[Architecture](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/ARCHITECTURE.md) · [Test evidence and project status](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/STATUS.md) · [Reliability experiments](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/KUBERNETES.md)
+[Release v1.0.0](https://github.com/JulianAscenzi/StockFlow/releases/tag/v1.0.0) · [Architecture](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/ARCHITECTURE.md) · [Test evidence and project status](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/STATUS.md) · [Reliability experiments](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/KUBERNETES.md)
+
+### [OrderFlow RPA](https://github.com/JulianAscenzi/orderflow-rpa)
+
+Browser automation for processing CSV and Excel orders through a local FastAPI portal.
+
+- **Workflow:** validates each row, submits valid orders in Chromium, and verifies the portal's confirmation.
+- **Safe reruns:** SQLite enforces unique order IDs so rerunning an input file preserves previously submitted orders.
+- **Audit trail:** records row-level outcomes in a JSONL journal and an Excel report, with screenshots for browser failures.
+- **Testing:** pytest covers core behavior and runs the CSV and Excel workflows end to end against the same database.
+
+`Python` · `Robot Framework` · `Playwright` · `FastAPI` · `SQLite` · `pytest`
 
 ### [Churn Prediction](https://github.com/JulianAscenzi/churnPrediction)
 
@@ -58,5 +69,7 @@ End-to-end machine learning project that predicts telecom customer churn using t
 ---
 
 ## Contact
+
+[Personal website repository](https://github.com/JulianAscenzi/MyWebPage)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-JulianAscenzi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/juli%C3%A1n-ascenzi-19435b320/)
