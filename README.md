@@ -18,9 +18,9 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 
 - **Languages & Frameworks:** Java 21, Spring Boot 4, Python, FastAPI
 - **Frontend:** React, TypeScript
-- **Data & Persistence:** PostgreSQL, Flyway, JPA / Hibernate, transactions, concurrency control
+- **Data & Persistence:** PostgreSQL, SQL Server, Flyway, JPA / Hibernate, transactions, concurrency control
 - **Security:** JWT, Spring Security, BCrypt
-- **Testing & Automation:** JUnit 5, Mockito, pytest, Playwright, Robot Framework
+- **Testing & Automation:** JUnit 5, Mockito, Testcontainers, pytest, Playwright, Appium, WebdriverIO, Postman / Newman, Robot Framework
 - **Delivery & Infrastructure:** Docker, Docker Compose, Kubernetes (kind), Helm, GitHub Actions, GHCR, Terraform
 - **Observability:** Prometheus, Grafana, Micrometer, Alertmanager, SLI / SLOs
 - **ML / Data:** scikit-learn, pandas, Jupyter
@@ -34,7 +34,7 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 Full-stack inventory and sales application for small businesses, with product and category management, stock movements, sales history, a daily dashboard, and JWT-based administrator authentication.
 
 - **Data consistency:** transactional sales and stock updates, pessimistic locking to prevent overselling, persistent idempotency, and historical sale snapshots.
-- **Testing:** 385 backend tests and 28 Playwright scenarios in the latest documented checkpoints, covering PostgreSQL integration, concurrency, rollback, and browser flows.
+- **Testing:** 406 backend tests and 35 Playwright scenarios in the latest documented checkpoints, covering PostgreSQL integration, concurrency, rollback, and browser flows.
 - **Reliability:** health probes, graceful shutdown, structured logs, Prometheus/Grafana dashboards, SLOs, error budgets, and recovery experiments in local Docker/Kubernetes environments.
 - **Delivery:** GitHub Actions tests OCI images before publishing to GHCR with SBOM/provenance; Helm deployments use image digests.
 - **Cloud design:** Terraform for AWS ECS Fargate, ALB, and RDS, with static validation and mock tests. AWS infrastructure has not been provisioned.
@@ -42,6 +42,16 @@ Full-stack inventory and sales application for small businesses, with product an
 `Java 21` · `Spring Boot 4` · `React` · `TypeScript` · `PostgreSQL` · `Flyway` · `Docker` · `Kubernetes` · `Helm` · `Terraform`
 
 [Release v1.0.0](https://github.com/JulianAscenzi/StockFlow/releases/tag/v1.0.0) · [Architecture](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/ARCHITECTURE.md) · [Test evidence and project status](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/STATUS.md) · [Reliability experiments](https://github.com/JulianAscenzi/StockFlow/blob/main/docs/KUBERNETES.md)
+
+### [MobileBank QA Suite](https://github.com/JulianAscenzi/mobilebank-qa-suite)
+
+End-to-end Quality Assurance and Test Automation portfolio project built around a simulated banking SUT (Spring Boot 3, Java 21, SQL Server 2022, and a mobile-first Web UI).
+
+- **Mobile & Web E2E:** Appium + WebdriverIO Page Object Model (Android/iOS) and Playwright mobile-viewport flows (`Pixel 7` & `iPhone 14`).
+- **API & Contract Testing:** Postman / Newman REST JSON and SOAP XML assertions, alongside JUnit 5, Mockito, MockMvc, and Testcontainers.
+- **Database & Diagnostics:** T-SQL stored procedure integrity checks, Python structured log latency analyzer (`p50`/`p95`/`max`), Master Test Plan, RTM, and reproducible bug reports.
+
+`Java 21` · `Spring Boot 3` · `SQL Server 2022` · `Appium` · `WebdriverIO` · `Playwright` · `Postman / Newman` · `Testcontainers` · `Python`
 
 ### [OrderFlow RPA](https://github.com/JulianAscenzi/orderflow-rpa)
 
