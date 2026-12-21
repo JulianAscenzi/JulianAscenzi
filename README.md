@@ -9,7 +9,7 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 ## Currently
 
 - Looking for my first backend developer role
-- Open to junior / semi-senior positions
+- Open to trainee / junior positions
 - Based in Buenos Aires, Argentina · Open to remote
 
 ---
@@ -82,4 +82,4 @@ End-to-end machine learning project that predicts telecom customer churn using t
 
 [Personal website repository](https://github.com/JulianAscenzi/MyWebPage)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-JulianAscenzi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/juli%C3%A1n-ascenzi-19435b320/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-JulianAscenzi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/julian-ascenzi/)
