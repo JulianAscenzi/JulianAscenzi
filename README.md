@@ -76,6 +76,29 @@ End-to-end machine learning project that predicts telecom customer churn using t
 
 `Python` · `scikit-learn` · `FastAPI` · `Pydantic` · `pandas` · `pytest` · `Jupyter`
 
+### [BugSnap QA](https://github.com/JulianAscenzi/bugsnap-qa)
+
+Manifest V3 browser extension for QA and Frontend teams that captures reproduction steps, console errors, failed network requests, and local screenshots.
+
+- **Privacy & minimal permissions:** uses `activeTab`, `scripting`, and `storage` with on-demand injection and local sanitization of PII, tokens, and URLs.
+- **Diagnostics & export:** isolated `MAIN` world hook captures failed `fetch`/`XHR` (`4xx`/`5xx`) requests and exports reports to Markdown, JSON, or a Playwright test draft.
+- **Testing:** strict TypeScript, Vite, ESLint, 8 Vitest unit tests, and GitHub Actions CI.
+
+`TypeScript` · `Manifest V3` · `Vite` · `Vitest` · `Playwright` · `GitHub Actions`
+
+---
+
+## Open Source Contributions
+
+### [spring-check](https://github.com/Siddardha-CH/spring-check)
+
+Static analyzer for catching common Spring Boot pitfalls in Java projects.
+
+- [PR #17](https://github.com/Siddardha-CH/spring-check/pull/17): `private-transactional` rule detecting `@Transactional` on private methods.
+- [PR #18](https://github.com/Siddardha-CH/spring-check/pull/18): `missing-valid` rule flagging missing `@Valid` annotations on request body parameters.
+- [PR #19](https://github.com/Siddardha-CH/spring-check/pull/19): `open-requests` rule detecting overly permissive `anyRequest().permitAll()` security configurations.
+- [PR #20](https://github.com/Siddardha-CH/spring-check/pull/20): inline `spring-check:ignore` suppression comments.
+
 ---
 
 ## Contact
