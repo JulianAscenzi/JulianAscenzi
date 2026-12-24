@@ -105,4 +105,4 @@ Static analyzer for catching common Spring Boot pitfalls in Java projects.
 
 [Personal website repository](https://github.com/JulianAscenzi/MyWebPage)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-JulianAscenzi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/julian-ascenzi/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-JulianAscenzi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/juli%C3%A1n-ascenzi-19435b320/)
