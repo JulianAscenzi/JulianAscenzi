@@ -11,6 +11,7 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 - Looking for my first backend developer role
 - Open to trainee / junior positions
 - Based in Buenos Aires, Argentina · Open to remote
+- **Quick evaluate (30s):** [Live Portfolio](https://julianascenzi.github.io/MyWebPage/) · [Resume (PDF)](https://julianascenzi.github.io/MyWebPage/CV_Julian_Ascenzi.pdf) · [LinkedIn](https://www.linkedin.com/in/julian-ascenzi/)
 
 ---
 
@@ -103,6 +104,6 @@ Static analyzer for catching common Spring Boot pitfalls in Java projects.
 
 ## Contact
 
-[Personal website repository](https://github.com/JulianAscenzi/MyWebPage)
+[Live portfolio](https://julianascenzi.github.io/MyWebPage/) · [Personal website repository](https://github.com/JulianAscenzi/MyWebPage)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-JulianAscenzi-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/julian-ascenzi/)
