@@ -11,6 +11,7 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 - Looking for my first backend developer role
 - Open to trainee / junior positions
 - Based in Buenos Aires, Argentina · Open to remote
+- **Open Source & Collaborations:** 13 merged PRs across [spring-check](https://github.com/Siddardha-CH/spring-check/pulls?q=is%3Apr+author%3AJulianAscenzi) (Java) and [Lupulados](https://github.com/juanascenzi-dev/Lupulados/pulls?q=is%3Apr+author%3AJulianAscenzi) (TypeScript)
 - **Quick evaluate (30s):** [Live Portfolio](https://julianascenzi.github.io/MyWebPage/) · [Resume (PDF)](https://julianascenzi.github.io/MyWebPage/CV_Julian_Ascenzi.pdf) · [LinkedIn](https://www.linkedin.com/in/julian-ascenzi/)
 
 ---
@@ -25,6 +26,27 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 - **Delivery & Infrastructure:** Docker, Docker Compose, Kubernetes (kind), Helm, GitHub Actions, GHCR, Terraform
 - **Observability:** Prometheus, Grafana, Micrometer, Alertmanager, SLI / SLOs
 - **ML / Data:** scikit-learn, pandas, Jupyter
+
+---
+
+## Open Source & Collaborations
+
+### [spring-check](https://github.com/Siddardha-CH/spring-check) — Open Source Contributor (4 merged PRs)
+
+Static analyzer for catching common Spring Boot pitfalls in pure Java (zero external dependencies). [View merged PRs →](https://github.com/Siddardha-CH/spring-check/pulls?q=is%3Apr+author%3AJulianAscenzi)
+
+- [PR #17](https://github.com/Siddardha-CH/spring-check/pull/17): `private-transactional` rule detecting `@Transactional` on private methods.
+- [PR #18](https://github.com/Siddardha-CH/spring-check/pull/18): `missing-valid` rule flagging missing `@Valid` annotations on `@RequestBody` parameters.
+- [PR #19](https://github.com/Siddardha-CH/spring-check/pull/19): `open-requests` rule detecting overly permissive `.anyRequest().permitAll()` security configurations.
+- [PR #20](https://github.com/Siddardha-CH/spring-check/pull/20): inline `spring-check:ignore` suppression comments in Java and config files.
+
+### [Lupulados](https://github.com/juanascenzi-dev/Lupulados) — Team Collaborator (9 merged PRs)
+
+Full-stack web application built in a pnpm TypeScript monorepo (`Express 5`, `PostgreSQL`, `Drizzle ORM`, `Zod`, `OpenAPI 3.1 / Orval`), deployed on Vercel. [Live Demo](https://lupulados-lupulados.vercel.app/) · [View merged PRs →](https://github.com/juanascenzi-dev/Lupulados/pulls?q=is%3Apr+author%3AJulianAscenzi)
+
+- Integrated Sentry production error tracking ([PR #7](https://github.com/juanascenzi-dev/Lupulados/pull/7)).
+- Fixed backend database schema constraints, validation limits, and UI duplication issues ([PR #3](https://github.com/juanascenzi-dev/Lupulados/pull/3), [PR #6](https://github.com/juanascenzi-dev/Lupulados/pull/6), [PR #8](https://github.com/juanascenzi-dev/Lupulados/pull/8)).
+- Expanded domain and backend automated test coverage ([PR #9](https://github.com/juanascenzi-dev/Lupulados/pull/9)) and shipped calculator/ordering features ([PR #1](https://github.com/juanascenzi-dev/Lupulados/pull/1), [PR #5](https://github.com/juanascenzi-dev/Lupulados/pull/5)).
 
 ---
 
@@ -86,19 +108,6 @@ Manifest V3 browser extension for QA and Frontend teams that captures reproducti
 - **Testing:** strict TypeScript, Vite, ESLint, 8 Vitest unit tests, and GitHub Actions CI.
 
 `TypeScript` · `Manifest V3` · `Vite` · `Vitest` · `Playwright` · `GitHub Actions`
-
----
-
-## Open Source Contributions
-
-### [spring-check](https://github.com/Siddardha-CH/spring-check)
-
-Static analyzer for catching common Spring Boot pitfalls in Java projects.
-
-- [PR #17](https://github.com/Siddardha-CH/spring-check/pull/17): `private-transactional` rule detecting `@Transactional` on private methods.
-- [PR #18](https://github.com/Siddardha-CH/spring-check/pull/18): `missing-valid` rule flagging missing `@Valid` annotations on request body parameters.
-- [PR #19](https://github.com/Siddardha-CH/spring-check/pull/19): `open-requests` rule detecting overly permissive `anyRequest().permitAll()` security configurations.
-- [PR #20](https://github.com/Siddardha-CH/spring-check/pull/20): inline `spring-check:ignore` suppression comments.
 
 ---
 
