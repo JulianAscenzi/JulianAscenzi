@@ -71,7 +71,7 @@ Full-stack inventory and sales application for small businesses, with product an
 Backend banking simulator and end-to-end QA Automation suite built with **Spring Boot 3.4, Java 21, SQL Server 2022, and a mobile-first Web UI**.
 
 - **Backend & SQL Integrity:** JWT-secured REST APIs, SOAP/WSDL endpoints (`/ws/accounts`), `X-Correlation-ID` tracing, atomic T-SQL stored procedures (`SERIALIZABLE`, `UPDLOCK, ROWLOCK`), daily limit enforcement, and BOLA authorization validation.
-- **Automated Verification:** 32 backend tests (JUnit 5, Mockito, MockMvc, Testcontainers with SQL Server), 80 Postman/Newman REST & SOAP assertions, 9 Playwright mobile-viewport E2E flows (`Pixel 7` & `iPhone 14`), and Appium + WebdriverIO Page Object Model.
+- **Automated Verification:** 29 backend tests (JUnit 5, Mockito, MockMvc, Testcontainers with SQL Server), 80 Postman/Newman REST & SOAP assertions, 9 Playwright mobile-viewport E2E flows (`Pixel 7` & `iPhone 14`), and Appium + WebdriverIO Page Object Model.
 - **Diagnostics & QA Documentation:** Python structured log latency analyzer (`p50`/`p95`/`max`), Master Test Plan, RTM, and reproducible bug reports.
 
 `Java 21` · `Spring Boot 3` · `SQL Server 2022` · `Appium` · `WebdriverIO` · `Playwright` · `Postman / Newman` · `Testcontainers` · `Python`
