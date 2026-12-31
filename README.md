@@ -18,11 +18,11 @@ I care about data consistency, meaningful tests, and systems that are easy to un
 
 ## Skills
 
-- **Languages & Frameworks:** Java 21, Spring Boot 4, Python, FastAPI
+- **Languages & Frameworks:** Java 21, Spring Boot 3 / 4, Spring Security, Spring Data JPA, Python, FastAPI
 - **Frontend:** React, TypeScript
-- **Data & Persistence:** PostgreSQL, SQL Server, Flyway, JPA / Hibernate, transactions, concurrency control
+- **Data & Persistence:** PostgreSQL 17, SQL Server 2022 (T-SQL Stored Procedures), Flyway, JPA / Hibernate, transactions, concurrency control
 - **Security:** JWT, Spring Security, BCrypt
-- **Testing & Automation:** JUnit 5, Mockito, Testcontainers, pytest, Playwright, Appium, WebdriverIO, Postman / Newman, Robot Framework
+- **Testing & Automation:** JUnit 5, Mockito, MockMvc, Testcontainers, pytest, Playwright, Appium, WebdriverIO, Postman / Newman, Robot Framework
 - **Delivery & Infrastructure:** Docker, Docker Compose, Kubernetes (kind), Helm, GitHub Actions, GHCR, Terraform
 - **Observability:** Prometheus, Grafana, Micrometer, Alertmanager, SLI / SLOs
 - **ML / Data:** scikit-learn, pandas, Jupyter
@@ -68,11 +68,11 @@ Full-stack inventory and sales application for small businesses, with product an
 
 ### [MobileBank QA Suite](https://github.com/JulianAscenzi/mobilebank-qa-suite)
 
-End-to-end Quality Assurance and Test Automation portfolio project built around a simulated banking SUT (Spring Boot 3, Java 21, SQL Server 2022, and a mobile-first Web UI).
+Backend banking simulator and end-to-end QA Automation suite built with **Spring Boot 3.4, Java 21, SQL Server 2022, and a mobile-first Web UI**.
 
-- **Mobile & Web E2E:** Appium + WebdriverIO Page Object Model (Android/iOS) and Playwright mobile-viewport flows (`Pixel 7` & `iPhone 14`).
-- **API & Contract Testing:** Postman / Newman REST JSON and SOAP XML assertions, alongside JUnit 5, Mockito, MockMvc, and Testcontainers.
-- **Database & Diagnostics:** T-SQL stored procedure integrity checks, Python structured log latency analyzer (`p50`/`p95`/`max`), Master Test Plan, RTM, and reproducible bug reports.
+- **Backend & SQL Integrity:** JWT-secured REST APIs, SOAP/WSDL endpoints (`/ws/accounts`), `X-Correlation-ID` tracing, atomic T-SQL stored procedures (`SERIALIZABLE`, `UPDLOCK, ROWLOCK`), daily limit enforcement, and BOLA authorization validation.
+- **Automated Verification:** 32 backend tests (JUnit 5, Mockito, MockMvc, Testcontainers with SQL Server), 80 Postman/Newman REST & SOAP assertions, 9 Playwright mobile-viewport E2E flows (`Pixel 7` & `iPhone 14`), and Appium + WebdriverIO Page Object Model.
+- **Diagnostics & QA Documentation:** Python structured log latency analyzer (`p50`/`p95`/`max`), Master Test Plan, RTM, and reproducible bug reports.
 
 `Java 21` · `Spring Boot 3` · `SQL Server 2022` · `Appium` · `WebdriverIO` · `Playwright` · `Postman / Newman` · `Testcontainers` · `Python`
 
